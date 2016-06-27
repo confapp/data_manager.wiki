@@ -5,7 +5,7 @@ Download the latest version of the ConfApp web guide at [github.com/confapp/web_
 ### Step 2: Download the conference database
 **In Chrome**, navigate to the [ConfApp admin site (admin.conf-app.com)](http://admin.conf-app.com/) and select your conference. At the bottom of the page, click "Download Current Database":
 
-![click "Download Current Database"](https://www.dropbox.com/s/96hu63m10r2kvsv/save_database.png?raw=1 =250x). 
+![click "Download Current Database"](https://www.dropbox.com/s/96hu63m10r2kvsv/save_database.png?raw=1). 
 
 Extract the contents of the .zip file into the web guide folder (let's say `/path/to/confapp_web_guide`). You should end up with three additional files in the web guide folder:
 
